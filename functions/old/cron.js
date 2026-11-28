@@ -1,10 +1,7 @@
 const { spawn } = require('node:child_process');
 require('dotenv').config();
 
-/**
- * ord commands always index blocks first so it's no longer necessary to add it here
- * --bitcoin-data-dir was added in case it needs to be separate from umbrel
-*/
+
 
 const {
     BITCOIN_DATA_DIR,
